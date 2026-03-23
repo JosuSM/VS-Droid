@@ -1,0 +1,7 @@
+VS Droid v1.0-Alperce - Play Console short notes
+
+PT (<=500 chars)
+Guia de setup Termux agora totalmente bilingue (PT/EN), com passos de IntelliSense por linguagem. Corrigimos textos que apareciam em PT quando a app estava em EN e melhoramos a consistencia entre notificacao e dialogo de dependencias. Fluxo de publicacao reforcado com checksums SHA-256 para artefactos de release.
+
+EN (<=500 chars)
+Termux setup guide is now fully bilingual (PT/EN), with per-language IntelliSense steps. We fixed cases where PT text still appeared while the app was in EN and improved wording consistency between setup notifications and dependency dialogs. Publishing flow is strengthened with SHA-256 checksums for release artifacts.

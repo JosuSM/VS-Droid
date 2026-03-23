@@ -1,0 +1,3 @@
+-keep class com.vsdroid.app.** { *; }
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable

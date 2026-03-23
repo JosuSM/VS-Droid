@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/.kotlin
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+keystore.properties
+*.jks
+*.keystore
+keystore.properties
+!keystore.properties.example
+
+# Release artifacts
+VS_Droid_*.apk
+VS_Droid_*.aab
+*.idsig
+release_artifacts/
+build*.txt

@@ -1,0 +1,12 @@
+<resources>
+    <!-- Base application theme — Compose takes over from here -->
+    <style name="Theme.VSDroid" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- Splash screen theme -->
+    <style name="Theme.VSDroid.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">300</item>
+        <item name="postSplashScreenTheme">@style/Theme.VSDroid</item>
+    </style>
+</resources>

@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1E1E1E"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Code brackets: < /> -->
+    <!-- Left bracket < -->
+    <path
+        android:fillColor="#007ACC"
+        android:pathData="M28,54 L42,38 L46,42 L36,54 L46,66 L42,70 Z" />
+
+    <!-- Right bracket > -->
+    <path
+        android:fillColor="#007ACC"
+        android:pathData="M80,54 L66,38 L62,42 L72,54 L62,66 L66,70 Z" />
+
+    <!-- Slash / -->
+    <path
+        android:fillColor="#4EC9B0"
+        android:pathData="M60,36 L48,72 L52,73 L64,37 Z" />
+</vector>
